@@ -9,7 +9,6 @@ fi;
 
 AutoDoc(rec(
     scaffold := rec(
-        TitlePage := false,
         includes := [
             "intro.xml",
             "random.xml",
