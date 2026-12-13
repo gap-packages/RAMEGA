@@ -8,8 +8,13 @@ if fail = LoadPackage("AutoDoc", ">= 2016.01.21") then
 fi;
 
 AutoDoc(rec(
-    gapdoc := rec(
-                main:= "ramega.xml",
-                bib := "ramegabib.xml"
-                )
+    scaffold := rec(
+        TitlePage := false,
+        includes := [
+            "intro.xml",
+            "random.xml",
+        ],
+        bib := "ramegabib.xml",
+    ),
+    gapdoc := rec( bib := "ramegabib.xml" ),
 ));
