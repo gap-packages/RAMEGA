@@ -30,6 +30,10 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := true,
     Email         := "baloghzsa@gmail.com",
+    PostalAddress := Concatenation(
+                       "Department of Mathematical Sciences\n",
+                       "UAEU\n",
+                       "Al Ain, United Arab Emirates" ),
    	Place         := "Al Ain",
     Institution   := "UAE University"
   ),
@@ -39,6 +43,10 @@ Persons := [
     IsAuthor      := true,
     IsMaintainer  := true,
     Email         := "vasyl.laver@uzhnu.edu.ua",
+    PostalAddress := Concatenation(
+                       "Department of Informative and Operating Systems and Technologies\n",
+                       "Uzhhorod National University\n",
+                       "Uzhhorod, Ukraine" ),
   	Place         := "Uzhhorod",
     Institution   := "Uzhhorod National University"
   ),
@@ -87,6 +95,15 @@ AvailabilityTest := ReturnTrue,
 
 TestFile := "tst/testall.g",
 
-Keywords := ["group rings", "group algebras", "random methods"]
+Keywords := ["group rings", "group algebras", "random methods"],
+
+AutoDoc := rec(
+    TitlePage := rec(
+        Copyright := Concatenation(
+            "&copyright; 2021 by the authors<P/>\n\n",
+            "This package may be distributed under the terms and conditions of the\n",
+            "GNU Public License Version 2 or higher.\n" ),
+    ),
+),
 
 ));
