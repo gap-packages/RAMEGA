@@ -81,8 +81,8 @@ true
 <Func Name="GetRandomUnit" Arg="KG"/>
 <Description>
 <!-- The names chosen for the arguments describe their meaning.-->
-For the group ring <C>KG</C> the function <C>GetRandomUnit</C> returns an unit
-(i.e. an invertible element) by a random way.
+For the group ring <C>KG</C> the function <C>GetRandomUnit</C> returns a unit
+(i.e. an invertible element) in a random way.
 
 <Example><![CDATA[
 gap> G:=CyclicGroup(4);
@@ -109,7 +109,7 @@ V(KG)=\{ \sum_{g \in G} \alpha_g g \in U(KG) \mid \sum_{g \in G} \alpha_g = 1 \}
 is called the group of normalized units of the group algebra <M>KG</M> <Cite Key="Bovdi_Szakacs_I"/>. <P/>
 
 For the group ring <C>KG</C> the function <C>GetRandomNormalizedUnit</C> returns a normalized unit
-(i.e. an invertible element with augmentation 1, <M>u \in V(KG)</M>) by a random way.
+(i.e. an invertible element with augmentation 1, <M>u \in V(KG)</M>) in a random way.
 
 <Example><![CDATA[
 gap> G:=DihedralGroup(IsFpGroup,16);;
@@ -132,7 +132,7 @@ the antiautomorphism <M>\eta</M> to the group algebra <M>KG</M> we obtain the in
 <Display>
   x = \sum_{g \in G} \alpha_g g \mapsto x^{*}= \sum_{g \in G} \alpha_g \eta(g)
 </Display>
-of KG which is called as <M>\eta</M>-involution. If <M>\eta(g)=g^{-1}</M> for all <M>g \in G</M> then this
+of KG which is called <M>\eta</M>-involution. If <M>\eta(g)=g^{-1}</M> for all <M>g \in G</M> then this
 involution is called canonical. Then, if <M>V(KG)</M> is the group of normalized units of <M>KG</M>, the subgroup
 of unitary units is defined as <Cite Key="BovdiSzakacs2006"/>
 <Display>
@@ -140,10 +140,10 @@ V_*(KG)=\{x \in V(FG) \mid x^* = x^{-1} \}.
 </Display>
 
 <P/> For the group algebra <C>KG</C> the function <C>GetRandomNormalizedUnitaryUnit</C> returns a normalized unitary unit
-(i.e. such an invertible element with augmentation 1, that <M>u\cdot u^{*}=1</M>) by a random way. Also, there
+(i.e. such an invertible element with augmentation 1, that <M>u\cdot u^{*}=1</M>) in a random way. Also, there
 exists a two-parametrical version of this method, where the second parameter <M>\eta</M> is an arbitrary antiautomorphism of <M>G</M>.
 In this case, the function <C>GetRandomNormalizedUnitaryUnit</C> returns a normalized unitary unit
-(i.e. such an invertible element with augmentation 1, that <M>u\cdot u^{*}=1</M>) by a random way
+(i.e. such an invertible element with augmentation 1, that <M>u\cdot u^{*}=1</M>) in a random way
 for the group algebra <C>KG</C> and an arbitrary antiautomorphism <C>eta</C>.
 
 
@@ -174,7 +174,7 @@ gap> u*RAMEGA_InvolutionKG(u, eta, KG);
 <Description>
 <!-- The names chosen for the arguments describe their meaning.-->
 For the group ring <C>KG</C> the function <C>GetRandomCentralNormalizedUnit</C> returns a central normalized unit
-(i.e. such an invertible element with augmentation 1, that <M>u\cdot x=x \cdot u</M>, <M>\forall x \in KG</M>) by a random way.
+(i.e. such an invertible element with augmentation 1, that <M>u\cdot x=x \cdot u</M>, <M>\forall x \in KG</M>) in a random way.
 
 <Example><![CDATA[
 gap> G:=CyclicGroup(IsFpGroup,4);;
@@ -205,7 +205,7 @@ A(KG)=\{ \sum_{g \in G} \alpha_g g \in KG \mid \sum_{g \in G} \alpha_g = 0 \}.
 </Display>
 <P/>
 For the modular group ring <C>KG</C> the function <C>GetRandomElementFromAugmentationIdeal</C> returns an element
-from the augmentation ideal of <M>KG</M> by a random way.
+from the augmentation ideal of <M>KG</M> in a random way.
 
 <Example><![CDATA[
 gap> G:=QuaternionGroup(16);
@@ -227,7 +227,7 @@ gap> Augmentation(u);
 <!-- The names chosen for the arguments describe their meaning.-->
 Let <C>KG</C> be a Lie n-Engel group ring and let <M>[x,y,y,\ldots,y]=0</M> for all <M>x, y \in KG </M>. Then the number of <M>y</M>'s in the last equation is called
  the Lie <M>n</M>-Engel length <Cite Key="shalev"/><Cite Key="kurdics_1"/><Cite Key="kurdics_2"/>. <P/>
-For the Lie n-Engel group ring <C>KG</C> and the maximal number of iterations <C>num</C> the function <C>RandomLienEngelLength</C> returns the Lie <M>n</M>-Engel length of <M>KG</M> by a random way.
+For the Lie n-Engel group ring <C>KG</C> and the maximal number of iterations <C>num</C> the function <C>RandomLienEngelLength</C> returns the Lie <M>n</M>-Engel length of <M>KG</M> in a random way.
 
 <Example><![CDATA[
 gap> G:=DihedralGroup(16);;
@@ -243,7 +243,7 @@ gap> RandomLienEngelLength(KG,100);
 <!-- The names chosen for the arguments describe their meaning.-->
 For the group ring <C>KG</C> (where <M>G</M> is a finite <M>p</M>-group and the characteristic of <M>K</M> is <M>p</M>) and the maximal number of
 iterations <C>num</C> the function <C>RandomExponent</C> returns the
-exponent of <C>V(KG)</C> <Cite Key="bovdi_exponent"/> <Cite Key="bovdi_salim_exponent"/> <Cite Key="shalev_2"/> by a random way.
+exponent of <C>V(KG)</C> <Cite Key="bovdi_exponent"/> <Cite Key="bovdi_salim_exponent"/> <Cite Key="shalev_2"/> in a random way.
 
 <Example><![CDATA[
 gap> G:=DihedralGroup(16);;
@@ -258,7 +258,7 @@ gap> RandomExponent(KG,100);
 <Description>
 <!-- The names chosen for the arguments describe their meaning.-->
 For the group ring <C>KG</C> (where <M>G</M> is a finite <M>p</M>-group and the characteristic of <M>K</M> is <M>p</M>) and the maximal number of iterations <C>num</C> the function <C>RandomExponentOfNormalizedUnitsCenter</C> returns the
-exponent of the center of the group of normalized units of <C>KG</C> by a random way.
+exponent of the center of the group of normalized units of <C>KG</C> in a random way.
 
 <Example><![CDATA[
 gap> G:=DihedralGroup(16);;
@@ -289,7 +289,7 @@ is called the nilpotency class of <M>H</M> <Cite Key="BaloghJuhasz2011"/><Cite K
 <Cite Key="shalev_4"/><Cite Key="shalev_5"/>.
 <P/>
   For the Lie nilpotent group ring <C>KG</C> and the maximal number of iterations <C>num</C> the function
-  <C>RandomNilpotencyClass</C> returns the nilpotency class of the group of normalized units of <C>KG</C> by a
+  <C>RandomNilpotencyClass</C> returns the nilpotency class of the group of normalized units of <C>KG</C> in a
   random way.
 
 
@@ -314,7 +314,7 @@ Denote by <M>dl_L(KG)</M> the minimal element of the set <M>\{m\in\mathbb N\;\ve
 
 
 For the modular group ring <C>KG</C> and a positive integer  <C>n</C> the function <C>RandomDerivedLength</C>
-returns the Lie derived length by a random way.
+returns the Lie derived length in a random way.
 
 <Example><![CDATA[
 gap> D:=DihedralGroup(IsFpGroup,8);;
@@ -328,8 +328,8 @@ gap> RandomDerivedLength(KG,100);
 <Func Name="RandomCommutatorSubgroup" Arg="KG, n"/>
 <Description>
 For the group ring <C>KG</C> and a positive integer  <C>n</C> the function <C>RandomCommutatorSubgroup</C> returns the commutator subgroup of the unit group of
-<M>KG</M> using <M>n</M> iterations by a random way. There is also an overloaded version of this method
-for finding the commutator subgroup of an arbitrary group <M>G</M> using <M>n</M> iterations by a random way.
+<M>KG</M> using <M>n</M> iterations in a random way. There is also an overloaded version of this method
+for finding the commutator subgroup of an arbitrary group <M>G</M> using <M>n</M> iterations in a random way.
 
 
 
@@ -347,7 +347,7 @@ gap> StructureDescription(SG);
 <Func Name="RandomCommutatorSubgroupOfNormalizedUnits" Arg="KG, n"/>
 <Description>
 For the modular group ring <C>KG</C> and a positive integer  <C>n</C> the function <C>RandomCommutatorSubgroupOfNormalizedUnits</C>
-returns the commutator subgroup of normalized units by a random way.
+returns the commutator subgroup of normalized units in a random way.
 
 <Example><![CDATA[
 gap> G:=DihedralGroup(8);;
@@ -365,7 +365,7 @@ Z(2)^0
 <Description>
 For a group ring <C>KG</C>, where <C>G</C> is a finite <C>p</C>-group and <C>K</C> has
 characteristic <C>p</C> and a positive integer <C>n</C>, where <C>n</C> is the number of iterations, the
-function <C>RandomNormalizedUnitGroup</C> returns the normalized unit group of <C>KG</C> by a random way.
+function <C>RandomNormalizedUnitGroup</C> returns the normalized unit group of <C>KG</C> in a random way.
 
 <Example><![CDATA[
 gap> G:=DihedralGroup(8);;
@@ -385,7 +385,7 @@ Z(2)^0
 <Func Name="RandomUnitarySubgroup" Arg="KG, n"/>
 <Description>
 For a modular group ring <C>KG</C> and a positive integer  <C>n</C>, where <C>n</C> is the number of iterations, the function <C>RandomUnitarySubgroup</C>
-returns the subgroup generated by the normalized unitary units (see  <Ref Func="GetRandomNormalizedUnitaryUnit" />) by a random way.
+returns the subgroup generated by the normalized unitary units (see  <Ref Func="GetRandomNormalizedUnitaryUnit" />) in a random way.
 
 <Example><![CDATA[
 gap> G:=DihedralGroup(8);;
@@ -405,7 +405,7 @@ gap> u*u^-1;
 <Description>
 For a modular group ring <C>KG</C>, where <C>G</C> is a <C>p</C>-group, and a positive integer  <C>n</C>, where <C>n</C> is the number of iterations, the function
 <C>RandomCommutatorSeries</C>
-returns the commutator series of the group of normalized units in <M>KG</M> by a random way.
+returns the commutator series of the group of normalized units in <M>KG</M> in a random way.
 
 <Example><![CDATA[
 gap> G:=DihedralGroup(8);;
@@ -429,7 +429,7 @@ and <M>y</M> in <M>G</M>. Thus, <M>G_2=[G,G]=G^{(1)}</M>, the derived subgroup o
 The lower central series is often denoted <M>y_n(G)</M>.
 <P/>For a group ring <C>KG</C>, for which <M>V(KG)</M> is nilpotent,
  and a positive integer  <C>n</C>, where <C>n</C> is the number of iterations, the function <C>RandomLowerCentralSeries</C>
-returns the lower central series of the group of normalized units of <M>KG</M> by a random way.
+returns the lower central series of the group of normalized units of <M>KG</M> in a random way.
 
 <Example><![CDATA[
 gap> G:=DihedralGroup(8);;
@@ -446,7 +446,7 @@ gap> CS:=RandomLowerCentralSeries(KG,100);
 <Description>
 For the group ring <C>KG</C>, where <C>G</C> is a finite <C>p</C>-group and <C>K</C> has characteristic <C>p</C>,
 and a positive integer  <C>n</C>, where <C>n</C> is the number of iterations, the function <C>RandomUnitaryOrder</C>
-returns the order of the unitary subgroup of <M>KG</M> <Cite Key="Creedon_Gildea_I"/> by a random way. Also, there exists a three-parametrical version of this method,
+returns the order of the unitary subgroup of <M>KG</M> <Cite Key="Creedon_Gildea_I"/> in a random way. Also, there exists a three-parametrical version of this method,
 where the third parameter <C>sigma</C> is an arbitrary anti-automorphism of <M>G</M>.
 
 <Example><![CDATA[
@@ -461,7 +461,7 @@ gap> ord:=RandomUnitaryOrder(KG,100);
 <Func Name="RandomOmega" Arg="G, m, n"/>
 <Description>
 
-For the <C>p</C> group <C>G</C> and a positive integers <C>m</C> and <C>n</C> (number of iterations) the function <C>RandomOmega</C>
+For the <C>p</C> group <C>G</C> and positive integers <C>m</C> and <C>n</C> (number of iterations) the function <C>RandomOmega</C>
 returns the subgroup of <M>G</M>, that is generated by the elements <M>g</M> for which <M>g^{p^m}=1</M>, by random search.
 
 <Example><![CDATA[
@@ -484,7 +484,7 @@ gap> (u^2)^2;
 <Func Name="RandomAgemo" Arg="G, m, n"/>
 <Description>
 
-For the <C>p</C>-group <C>G</C> and a positive integers <C>m</C> and <C>n</C> (number of iterations) the function <C>RandomOmega</C>
+For the <C>p</C>-group <C>G</C> and positive integers <C>m</C> and <C>n</C> (number of iterations) the function <C>RandomOmega</C>
 returns the subgroup of <M>G</M>, that is generated by the elements <M>g^{p^m}</M> by random search.
 
 <Example><![CDATA[
@@ -600,7 +600,7 @@ gap> Size(vkg);
 <Description>
   For a group ring <C>KG</C>, element <M>u \in KG</M>,  and a positive integer <C>n</C> (number of iterations), the function
   <C>RandomIsCentralElement</C>
-  returns true if u is a central element by random way.
+  returns true if u is a central element in a random way.
 
 <Example><![CDATA[
 gap> KG:=GroupRing(GF(2),CyclicGroup(16));;
@@ -615,7 +615,7 @@ true
 <Description>
   For a group ring <C>KG</C>, subgroup <C>N</C>, and a positive integer <C>n</C> (number of iterations), the function
   <C>RandomIsNormal</C>
-  returns true if N is normal in the normalized group of units by random way.
+  returns true if N is normal in the normalized group of units in a random way.
 
 <Example><![CDATA[
 gap> KG:=GroupRing(GF(2),CyclicGroup(4));;

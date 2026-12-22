@@ -53,7 +53,7 @@ Installation
 ------------
 
 As this package does not contain any C code, to install it just unpack the archive in the "pkg" directory of your
-GAP installation folder. Then enter command "LoadPackage( "ramega" );".
+GAP installation folder. Then enter the command "LoadPackage( "ramega" );".
 
 Good luck!
 
