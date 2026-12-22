@@ -17,15 +17,15 @@
 
 
 <Package>RAMEGA</Package> stands for ``RAndom MEthods in Group ALgebras".
-This package is dedicated to realization of some standard functions for group rings by the means of the random methods. This approach allows to compute the needed function
+This package is dedicated to realization of some standard functions for group rings by means of the random methods. This approach allows one to compute the needed function
 in a reasonable time and with minimal memory use even for the large group rings <Cite Key="Bovdi_Rosa_I"/>.<P/>
 
 The main purpose of <Package>RAMEGA</Package> is to deal with the group of units of group algebras, in particular,
-modular group algebras. In modular case the order of group of units is an exponential function
-of the order of basic group. Therefore the size of group of units can be very large even for smaller
+modular group algebras. In the modular case the order of the group of units is an exponential function
+of the order of the basic group. Therefore the size of the group of units can be very large even for smaller
 basic groups. This package contains random functions corresponding to the properties of
-group of units of group algebras. Most functions also can be found in <Package>LAGUNA</Package> <Cite Key="LAGUNA3.9.0"/>, but due to
-random methods, their computation time are significantly reduced in <Package>RAMEGA</Package>.<P/>
+the group of units of group algebras. Most functions also can be found in <Package>LAGUNA</Package> <Cite Key="LAGUNA3.9.0"/>, but due to
+random methods, their computation time is significantly reduced in <Package>RAMEGA</Package>.<P/>
 
 <Package>RAMEGA</Package> also contains functions related to Lie properties of group algebras and there are some functions
 that work for any group structure not only for group algebras.<P/>
@@ -34,8 +34,8 @@ that work for any group structure not only for group algebras.<P/>
 <Heading>Overview over this manual</Heading>
 Chapter <Ref Chap="random"/> describes the functions for group algebras which were obtained using the random methods. There are three subchapters in it.
 The first one, <Ref Chap="random_basic"/>, describes some basic operations for group algebras, which don't involve randomness. Chapter <Ref Chap="random_methods_elements"/>
-describes the methods, which return the elements with some desired property by a random way. Chapter <Ref Chap="random_methods_general"/> describes some general methods for
-group algebras. All the methods in this section also return the result by a random way.  
+describes the methods, which return the elements with some desired property in a random way. Chapter <Ref Chap="random_methods_general"/> describes some general methods for
+group algebras. All the methods in this section also return the result in a random way.  
 </Section>
 
 <Section Label="instal">
@@ -45,7 +45,7 @@ archive file <F>ramega-x.x.tar.gz</F> and unpack it in a directory called <Q><F>
 necessarily) in the <Q><F>pkg</F></Q> subdirectory of your &GAP; 4
 installation. It creates a subdirectory called <Q><F>RAMEGA</F></Q>.<P/>
 
-As <Package>RAMEGA</Package> has no additional C libraries, there is no need in any additional installation steps.<P/>
+As <Package>RAMEGA</Package> has no additional C libraries, there is no need for any additional installation steps.<P/>
 
 </Section>
 
